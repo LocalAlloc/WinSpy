@@ -1,0 +1,8 @@
+Running in handicap mode. No driver or bootkit can be installed. (0x01)
+Failed to extract the miner. (0x02)
+Secure Boot Enabled. (0x03)
+[!] Failed to create configuration registry key. (0x04)
+Severity Level Exceeded Threshold.(1) (0x05)
+Severity Level Exceeded Threshold.(2) (0x06)
+[!] Uninstalling XCX Bootkit and Rootkit Components (0x07)
+Failed to run the miner. (0x08)
