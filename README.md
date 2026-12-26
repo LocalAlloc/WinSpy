@@ -2,6 +2,13 @@
 
 This is a malware I created during my inactivity of over 2 years from the malware community.
 
+# Sources (Thanks so much for making this code free to use!)
+
+https://github.com/mattiwatti/efiguard
+https://github.com/bytecode77/r77-rootkit (Dead now :( )
+https://github.com/ZeroMemoryEx/Chaos-Rootkit
+https://github.com/ayoubfaouzi/al-khaser
+
 # /* Small Note By The Author. */
 
 This malware was created by LocalAll0c. A small recount of the malware. It is based on a "r77" like rootkit. It has overall 2 rootkits.
