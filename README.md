@@ -1,18 +1,29 @@
+
 # WinSpy
 
 This is a malware I created during my inactivity of over 2 years from the malware community.
 
+## Table of Contents
+
+- [Sources](#sources)
+- [Small Note By The Author](#small-note-by-the-author)
+- [Disclaimer](#disclaimer)
+- [File Explanation](#file-explanation)
+
+---
+
 ## Sources
-*(Thanks so much for making this code free to use! ❤️)*
+
+*Thanks so much for making this code free to use! ❤️*
 
 - [EfiGuard](https://github.com/mattiwatti/efiguard)
 - [r77-rootkit](https://github.com/bytecode77/r77-rootkit) — *(Dead now :()*
 - [Chaos-Rootkit](https://github.com/ZeroMemoryEx/Chaos-Rootkit)
 - [al-khaser](https://github.com/ayoubfaouzi/al-khaser)
 
-# There is explanation of the Files in The End. 
+---
 
-# /* Small Note By The Author. */
+## Small Note By The Author
 
 This malware was created by LocalAll0c. A small recount of the malware. It is based on a "r77" like rootkit. It has overall 2 rootkits.
 
@@ -48,6 +59,23 @@ I do not want to use the word complete yet. Because the world is full knowledge 
 
 So far this is the work I have been able to produce.
 
-# Whatever I wrote might be a overhaul.
+---
 
-So verify it yourself. The Creator is not responsible for any "illegal" use of this code. It is purely for educational purposes **only**.
+## Disclaimer
+
+Whatever I wrote might be a overhaul. So verify it yourself.
+
+The Creator is not responsible for any "illegal" use of this code. It is purely for educational purposes **only**.
+
+---
+
+## File Explanation.
+
+the docs folder contains the actual malware source code. It includes the main solution file. Compile it with Visual Studio 2022. It is missing a few resources like the icon file and stuff. Not too much of a bother right?
+The EFIGUARD folder contains the compiled efi files for the so mentioned bootkit. It is modified to suit the purpose you might as well check the source if your that much of a nerd. 
+the driver folder is the ring0 rootkit. It is quite handy. I have also attached a controller so it can be used to steer the driver. 
+the roo2du folder contains the ring1 rootkit(The dll file. Taken from the r77 rootkit. modified a bit to host the watchdog. And a bit more modifications.)
+
+
+
+
