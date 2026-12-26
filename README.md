@@ -9,7 +9,7 @@ This is a malware I created during my inactivity of over 2 years from the malwar
 - [Small Note By The Author](#small-note-by-the-author)
 - [Disclaimer](#disclaimer)
 - [File Explanation](#file-explanation)
-- [Donate](#Donate-and-Contact (Please make sure to mention my name. And donate if you ever use this code. Changes and improvements are welcomed from anyone. Text me in discord ❤️))
+- [Donate](#Donate-and-Contact)
 
 ---
 
@@ -83,7 +83,9 @@ the driver folder is the ring0 rootkit. It is quite handy. I have also attached 
 
 the roo2du folder contains the ring1 rootkit(The dll file. Taken from the r77 rootkit. modified a bit to host the watchdog. And a bit more modifications.)
 
-## Donate and Contact (Please make sure to mention my name. And donate if you ever use this code. Changes and improvements are welcomed from anyone. Text me in discord ❤️)
+## Donate and Contact 
+
+## (Please make sure to mention my name. And donate if you ever use this code. Changes and improvements are welcomed from anyone. Text me in discord ❤️)
 
 Monero : 49xzTsGU2tYQEEpnD1cTzwTLv7kzgnvmJXPsvkQ5gfm9VZ52aCVKbfFGU9GXhrFfqeAQp8ewMTtHRPC7t3PvS5zD5fQx2ks
 discord : peculiar_boy
