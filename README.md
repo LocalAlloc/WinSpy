@@ -9,6 +9,7 @@ This is a malware I created during my inactivity of over 2 years from the malwar
 - [Small Note By The Author](#small-note-by-the-author)
 - [Disclaimer](#disclaimer)
 - [File Explanation](#file-explanation)
+- [Donate](#Donate-and-Contact (Please make sure to mention my name. And donate if you ever use this code. Changes and improvements are welcomed from anyone. Text me in discord ❤️))
 
 ---
 
