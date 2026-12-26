@@ -1,0 +1,657 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="BypassUAC">
+      <UniqueIdentifier>{66361f54-5af9-426e-9090-0abd831eb41b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ProcessListener">
+      <UniqueIdentifier>{b99f0fcc-fec2-4a07-acdb-da008695c38d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Log">
+      <UniqueIdentifier>{9057806a-2801-406a-aad3-f04eafbc539c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WMI">
+      <UniqueIdentifier>{3d4c8cf8-21a0-46fd-80b9-b36ecc2de142}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LoadDrv">
+      <UniqueIdentifier>{34984acb-d1cd-4439-93ec-1eb6d043159d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Unhook">
+      <UniqueIdentifier>{11fa3f91-83e1-407e-af09-a0ce9428e62c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BootKit">
+      <UniqueIdentifier>{a04d89ec-2a3b-4702-9569-13e9bb1c8aae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rootkit">
+      <UniqueIdentifier>{6216f4b8-6103-4632-82c8-9b73f87869ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Setup_XM">
+      <UniqueIdentifier>{a4a82bbe-2267-4338-8f21-1536cf30a0e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AntiAnalysis">
+      <UniqueIdentifier>{a80af202-83a7-42ce-9291-34f44d09c629}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AntiDebug">
+      <UniqueIdentifier>{65523328-9fc0-4b83-9d4d-04b3a7f1e117}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AntiDisassm">
+      <UniqueIdentifier>{a5d41c56-f3d0-4aea-9934-7ceba1c74836}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AntiDump">
+      <UniqueIdentifier>{5beb2132-2e79-42cf-8f34-d4d5ded28652}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AntiVM">
+      <UniqueIdentifier>{b6ba50bf-164b-4a36-a014-efefcabdc492}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CodeInjection">
+      <UniqueIdentifier>{260a7abe-8bc2-4268-b28d-e04d117bf49a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TimingAttacks">
+      <UniqueIdentifier>{95eb01a7-16fc-41b6-b64b-a069c3d86406}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shared">
+      <UniqueIdentifier>{25a2b761-7558-4018-9ee7-61195964edc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="[Main] -- &gt; [Analyse]">
+      <UniqueIdentifier>{de9587a7-96e5-4fec-9e30-3a18d12abcf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverController">
+      <UniqueIdentifier>{81bf1f04-a829-49d9-b83b-c02e78dcc6f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BypassCheck">
+      <UniqueIdentifier>{9f4e1775-da99-4b25-bd49-7754ab0a2753}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CrashHandler">
+      <UniqueIdentifier>{e666db5e-2a85-4d99-bf74-0159cc096a8f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BypassUAC.h">
+      <Filter>BypassUAC</Filter>
+    </ClInclude>
+    <ClInclude Include="mindef.h">
+      <Filter>ProcessListener</Filter>
+    </ClInclude>
+    <ClInclude Include="ProcessListener.h">
+      <Filter>ProcessListener</Filter>
+    </ClInclude>
+    <ClInclude Include="Setup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Log</Filter>
+    </ClInclude>
+    <ClInclude Include="WmiPersist.h">
+      <Filter>WMI</Filter>
+    </ClInclude>
+    <ClInclude Include="hde64.h">
+      <Filter>LoadDrv</Filter>
+    </ClInclude>
+    <ClInclude Include="table64.h">
+      <Filter>LoadDrv</Filter>
+    </ClInclude>
+    <ClInclude Include="ntdll.h">
+      <Filter>LoadDrv</Filter>
+    </ClInclude>
+    <ClInclude Include="global.h">
+      <Filter>LoadDrv</Filter>
+    </ClInclude>
+    <ClInclude Include="Syscalls.h">
+      <Filter>Unhook</Filter>
+    </ClInclude>
+    <ClInclude Include="Install.h">
+      <Filter>BootKit</Filter>
+    </ClInclude>
+    <ClInclude Include="InstallRootkit.h">
+      <Filter>Rootkit</Filter>
+    </ClInclude>
+    <ClInclude Include="EfiGuard.h">
+      <Filter>BootKit</Filter>
+    </ClInclude>
+    <ClInclude Include="EfiDSEFix.h">
+      <Filter>BootKit</Filter>
+    </ClInclude>
+    <ClInclude Include="rawData.h">
+      <Filter>Setup_XM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiAnalysis\pch.h">
+      <Filter>AntiAnalysis</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiAnalysis\process.h">
+      <Filter>AntiAnalysis</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\BeingDebugged.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\CheckRemoteDebuggerPresent.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\CloseHandle_InvalidHandle.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\HardwareBreakpoints.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\Interrupt_0x2d.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\Interrupt_3.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\IsDebuggerPresent.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\LowFragmentationHeap.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\MemoryBreakpoints_PageGuard.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ModuleBoundsHookCheck.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtGlobalFlag.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugFlags.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugObject.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugPort.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtQueryObject_ObjectInformation.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtQuerySystemInformation_SystemKernelDebuggerInformation.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtSetInformationThread_ThreadHideFromDebugger.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtSystemDebugControl.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\NtYieldExecution.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\OutputDebugStringAPI.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\PageExceptionBreakpointCheck.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ParentProcess.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\pch.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ProcessHeap_Flags.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ProcessHeap_ForceFlags.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ProcessJob.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\ScanForModules.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\SeDebugPrivilege.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\SetHandleInformation_API.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\SharedUserData_KernelDebugger.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\SoftwareBreakpoints.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\TLS_callbacks.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\TrapFlag.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\UnhandledExceptionFilter_Handler.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\WriteWatch.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDebug\WUDF_IsDebuggerPresent.h">
+      <Filter>AntiDebug</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDisassm\AntiDisassm.h">
+      <Filter>AntiDisassm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDisassm\pch.h">
+      <Filter>AntiDisassm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDump\ErasePEHeaderFromMemory.h">
+      <Filter>AntiDump</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDump\pch.h">
+      <Filter>AntiDump</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiDump\SizeOfImage.h">
+      <Filter>AntiDump</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Generic.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\HyperV.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\KVM.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Parallels.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\pch.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Qemu.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Services.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\VirtualBox.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\VirtualPC.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\VMWare.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Wine.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AntiVM\Xen.h">
+      <Filter>AntiVM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\CreateRemoteThread.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\GetSetThreadContext.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\NtCreateThreadEx.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\pch.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\QueueUserAPC.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\RtlCreateUserThread.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CodeInjection\SetWindowsHooksEx.h">
+      <Filter>CodeInjection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\TimingAttacks\pch.h">
+      <Filter>TimingAttacks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\TimingAttacks\timing.h">
+      <Filter>TimingAttacks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\APIs.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\ApiTypeDefs.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\Common.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\log.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\pch.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\Utils.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\VersionHelpers.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\winapifamily.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Shared\WinStructs.h">
+      <Filter>Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="..\pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Setup_Ctrl.h">
+      <Filter>DriverController</Filter>
+    </ClInclude>
+    <ClInclude Include="RawDataEFI.h">
+      <Filter>BootKit</Filter>
+    </ClInclude>
+    <ClInclude Include="RawDataDrv.h">
+      <Filter>Rootkit</Filter>
+    </ClInclude>
+    <ClInclude Include="rawDataps.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BypassUAC.cpp">
+      <Filter>BypassUAC</Filter>
+    </ClCompile>
+    <ClCompile Include="ProcessListener.cpp">
+      <Filter>ProcessListener</Filter>
+    </ClCompile>
+    <ClCompile Include="Setup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Util.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Log</Filter>
+    </ClCompile>
+    <ClCompile Include="WmiPersist.cpp">
+      <Filter>WMI</Filter>
+    </ClCompile>
+    <ClCompile Include="hde64.cpp">
+      <Filter>LoadDrv</Filter>
+    </ClCompile>
+    <ClCompile Include="pe.cpp">
+      <Filter>LoadDrv</Filter>
+    </ClCompile>
+    <ClCompile Include="loader.cpp">
+      <Filter>LoadDrv</Filter>
+    </ClCompile>
+    <ClCompile Include="Unhook.cpp">
+      <Filter>Unhook</Filter>
+    </ClCompile>
+    <ClCompile Include="Syscalls.cpp">
+      <Filter>Unhook</Filter>
+    </ClCompile>
+    <ClCompile Include="Install.cpp">
+      <Filter>BootKit</Filter>
+    </ClCompile>
+    <ClCompile Include="InstallRootkit.cpp">
+      <Filter>Rootkit</Filter>
+    </ClCompile>
+    <ClCompile Include="EfiCompat.h">
+      <Filter>BootKit</Filter>
+    </ClCompile>
+    <ClCompile Include="EfiDSEFix.cpp">
+      <Filter>BootKit</Filter>
+    </ClCompile>
+    <ClCompile Include="Disable_DSE.cpp">
+      <Filter>BootKit</Filter>
+    </ClCompile>
+    <ClCompile Include="XM.cpp">
+      <Filter>Setup_XM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiAnalysis\process.cpp">
+      <Filter>AntiAnalysis</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\BeingDebugged.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\CheckRemoteDebuggerPresent.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\CloseHandle_InvalidHandle.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\HardwareBreakpoints.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\Interrupt_0x2d.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\Interrupt_3.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\IsDebuggerPresent.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\LowFragmentationHeap.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\MemoryBreakpoints_PageGuard.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ModuleBoundsHookCheck.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtGlobalFlag.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugFlags.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugObject.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQueryInformationProcess_ProcessDebugPort.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQueryObject_AllTypesInformation.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQueryObject_ObjectTypeInformation.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtQuerySystemInformation_SystemKernelDebuggerInformation.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtSetInformationThread_ThreadHideFromDebugger.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtSystemDebugControl.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\NtYieldExecution.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\OutputDebugStringAPI.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\PageExceptionBreakpointCheck.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ParentProcess.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ProcessHeap_Flags.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ProcessHeap_ForceFlags.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ProcessJob.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\ScanForModules.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\SeDebugPrivilege.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\SetHandleInformation_API.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\SharedUserData_KernelDebugger.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\SoftwareBreakpoints.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\TLS_callbacks.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\TrapFlag.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\UnhandledExceptionFilter_Handler.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\WriteWatch.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDebug\WUDF_IsDebuggerPresent.cpp">
+      <Filter>AntiDebug</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDisassm\AntiDisassm.cpp">
+      <Filter>AntiDisassm</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDump\ErasePEHeaderFromMemory.cpp">
+      <Filter>AntiDump</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiDump\SizeOfImage.cpp">
+      <Filter>AntiDump</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Generic.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\HyperV.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\KVM.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Parallels.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Qemu.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Services.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\VirtualBox.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\VirtualPC.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\VMWare.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Wine.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AntiVM\Xen.cpp">
+      <Filter>AntiVM</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\CreateRemoteThread.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\GetSetThreadContext.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\NtCreateThreadEx.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\QueueUserAPC.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\RtlCreateUserThread.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CodeInjection\SetWindowsHooksEx.cpp">
+      <Filter>CodeInjection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\TimingAttacks\timing.cpp">
+      <Filter>TimingAttacks</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Shared\APIs.cpp">
+      <Filter>Shared</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Shared\ApiTypeDefs.cpp">
+      <Filter>Shared</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Shared\Common.cpp">
+      <Filter>Shared</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Shared\log.cpp">
+      <Filter>Shared</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Shared\Utils.cpp">
+      <Filter>Shared</Filter>
+    </ClCompile>
+    <ClCompile Include="..\pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HitAndRun.cpp">
+      <Filter>[Main] -- &gt; [Analyse]</Filter>
+    </ClCompile>
+    <ClCompile Include="Setup_Ctrl.cpp">
+      <Filter>DriverController</Filter>
+    </ClCompile>
+    <ClCompile Include="check.cpp">
+      <Filter>BypassCheck</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashHandler.cpp">
+      <Filter>CrashHandler</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="WinSpy.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\RootKit2Ducky\x64\Release\RKDLL.dll" />
+    <None Include="..\AntiDisassm\AntiDisassm_x86.asm">
+      <Filter>AntiDisassm</Filter>
+    </None>
+    <None Include="..\AntiDebug\int2d_x86.asm">
+      <Filter>AntiDebug</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\No Escape\Icon1.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="..\AntiDebug\int2d_x64.asm">
+      <Filter>AntiDebug</Filter>
+    </MASM>
+    <MASM Include="..\AntiDisassm\AntiDisassm_x64.asm">
+      <Filter>AntiDisassm</Filter>
+    </MASM>
+  </ItemGroup>
+</Project>
