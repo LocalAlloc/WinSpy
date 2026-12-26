@@ -1,0 +1,414 @@
+ EfiGuardDxe
+
+ Timestamp is 6ab7e62d (Sat Sep 26 21:05:09 2026)
+
+ Preferred load address is 0000000000000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000001d0H .text                   CODE
+ 0001:000001d0 0000baa4H .text$mn                CODE
+ 0002:00000000 000000e0H .data                   DATA
+ 0002:000000e0 0003f61cH .rdata                  DATA
+ 0002:0003f6fc 00000144H .rdata$voltmd           DATA
+ 0002:0003f840 00000028H .rdata$zzzdbg           DATA
+ 0002:0003f868 00000738H .xdata                  DATA
+ 0002:0003ffa0 000040e0H .bss                    DATA
+ 0003:00000000 000004ecH .pdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_flags              0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000000       __ImageBase                0000000000000000     <linker-defined>
+ 0001:00000000       AsmDisableCet              0000000000001000     EfiGuardDxe:Cet.obj
+ 0001:00000020       AsmEnableCet               0000000000001020     EfiGuardDxe:Cet.obj
+ 0001:00000030       AsmReadCr0                 0000000000001030     BaseLib:ReadCr0.obj
+ 0001:00000040       AsmWriteCr0                0000000000001040     BaseLib:WriteCr0.obj
+ 0001:00000050       AsmReadCr4                 0000000000001050     BaseLib:ReadCr4.obj
+ 0001:00000060       InternalMemSetMem64        0000000000001060     BaseMemoryLibOptDxe:SetMem64.obj
+ 0001:00000080       InternalMemCopyMem         0000000000001080     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:00000100       InternalMemSetMem          0000000000001100     BaseMemoryLibOptDxe:SetMem.obj
+ 0001:00000140       InternalMemZeroMem         0000000000001140     BaseMemoryLibOptDxe:ZeroMem.obj
+ 0001:00000160       InternalMemCompareMem      0000000000001160     BaseMemoryLibOptDxe:CompareMem.obj
+ 0001:00000180       InternalMemSetMem32        0000000000001180     BaseMemoryLibOptDxe:SetMem32.obj
+ 0001:00000190       CpuPause                   0000000000001190     BaseLib:CpuPause.obj
+ 0001:000001a0       AsmCpuid                   00000000000011a0     BaseLib:CpuId.obj
+ 0001:000001d0       _DriverUnloadHandler       00000000000011d0 f   UefiDriverEntryPoint:DriverEntryPoint.obj
+ 0001:000001d8       _ModuleEntryPoint          00000000000011d8 f   UefiDriverEntryPoint:DriverEntryPoint.obj
+ 0001:00000270       SetServicePointer          0000000000001270 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000350       HookedLoadImage            0000000000001350 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000790       HookedSetVariable          0000000000001790 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000b80       ExitBootServicesEvent      0000000000001b80 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000e50       SetVirtualAddressMapEvent  0000000000001e50 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000ea0       DriverConfigure            0000000000001ea0 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00000ee0       EfiGuardUnload             0000000000001ee0 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:00001120       EfiGuardInitialize         0000000000002120 f   EfiGuardDxe:EfiGuardDxe.obj
+ 0001:000013d0       RtlSleep                   00000000000023d0 f   EfiGuardDxe:util.obj
+ 0001:000014a0       PrintLoadedImageInfo       00000000000024a0 f   EfiGuardDxe:util.obj
+ 0001:00001530       AppendKernelPatchMessage   0000000000002530 f   EfiGuardDxe:util.obj
+ 0001:000015c0       PrintKernelPatchInfo       00000000000025c0 f   EfiGuardDxe:util.obj
+ 0001:00001650       CopyWpMem                  0000000000002650 f   EfiGuardDxe:util.obj
+ 0001:00001710       SetWpMem                   0000000000002710 f   EfiGuardDxe:util.obj
+ 0001:000017d0       WaitForKey                 00000000000027d0 f   EfiGuardDxe:util.obj
+ 0001:00001b80       PatchBootManager           0000000000002b80 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00004660       PatchNtoskrnl              0000000000005660 f   EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:00004910       RtlpImageNtHeaderEx        0000000000005910 f   EfiGuardDxe:pe.obj
+ 0001:00004a00       GetInputFileType           0000000000005a00 f   EfiGuardDxe:pe.obj
+ 0001:00004b70       GetProcedureAddress        0000000000005b70 f   EfiGuardDxe:pe.obj
+ 0001:00004c80       FindIATAddressForImport    0000000000005c80 f   EfiGuardDxe:pe.obj
+ 0001:00004f70       RtlpImageDirectoryEntryToDataEx 0000000000005f70 f   EfiGuardDxe:pe.obj
+ 0001:00005090       FindFunctionStart          0000000000006090 f   EfiGuardDxe:pe.obj
+ 0001:00005190       FindResourceDataById       0000000000006190 f   EfiGuardDxe:pe.obj
+ 0001:00008990       BlStatusPrintNoop          0000000000009990 f   EfiGuardDxe:PatchWinload.obj
+ 0001:000089b0       HookedOslFwpKernelSetupPhase1 00000000000099b0 f   EfiGuardDxe:PatchWinload.obj
+ 0001:00008bb0       PatchImgpValidateImageHash 0000000000009bb0 f   EfiGuardDxe:PatchWinload.obj
+ 0001:000092a0       PatchImgpFilterValidationFailure 000000000000a2a0 f   EfiGuardDxe:PatchWinload.obj
+ 0001:000097b0       FindOslFwpKernelSetupPhase1 000000000000a7b0 f   EfiGuardDxe:PatchWinload.obj
+ 0001:0000a1e0       PatchWinload               000000000000b1e0 f   EfiGuardDxe:PatchWinload.obj
+ 0001:0000a890       ZydisDecoderTreeGetChildNode 000000000000b890 f   EfiGuardDxe:DecoderData.obj
+ 0001:0000abfc       StrnLenS                   000000000000bbfc f   BaseLib:SafeString.obj
+ 0001:0000ac28       InternalAllocatePool       000000000000bc28 f   UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0001:0000ac64       BasePrintLibFillBuffer     000000000000bc64 f   BasePrintLib:PrintLibInternal.obj
+ 0001:0000ac98       BasePrintLibSPrintMarker   000000000000bc98 f   BasePrintLib:PrintLibInternal.obj
+ 0001:0000bb80       BasePrintLibSPrint         000000000000cb80 f   BasePrintLib:PrintLibInternal.obj
+ 0001:0000bba8       InternalPrint              000000000000cba8 f   UefiLib:UefiLibPrint.obj
+ 0001:0000bc44       Print                      000000000000cc44 f   UefiLib:UefiLibPrint.obj
+ 0002:00000000       gEfiLoadedImageProtocolGuid 000000000000d000     EfiGuardDxe:AutoGen.obj
+ 0002:00000010       gEfiGlobalVariableGuid     000000000000d010     EfiGuardDxe:AutoGen.obj
+ 0002:00000020       gEfiDriverSupportedEfiVersionProtocolGuid 000000000000d020     EfiGuardDxe:AutoGen.obj
+ 0002:00000030       gEfiGuardDriverProtocolGuid 000000000000d030     EfiGuardDxe:AutoGen.obj
+ 0002:00000040       gEfiDevicePathToTextProtocolGuid 000000000000d040     EfiGuardDxe:AutoGen.obj
+ 0002:00000050       gEfiSimpleTextInputExProtocolGuid 000000000000d050     EfiGuardDxe:AutoGen.obj
+ 0002:00000060       gEfiDevicePathUtilitiesProtocolGuid 000000000000d060     EfiGuardDxe:AutoGen.obj
+ 0002:00000070       gEfiShellProtocolGuid      000000000000d070     EfiGuardDxe:AutoGen.obj
+ 0002:00000080       gEfiEventExitBootServicesGuid 000000000000d080     EfiGuardDxe:AutoGen.obj
+ 0002:00000090       gEfiAcpi20TableGuid        000000000000d090     EfiGuardDxe:AutoGen.obj
+ 0002:000000a0       gEfiEventVirtualAddressChangeGuid 000000000000d0a0     EfiGuardDxe:AutoGen.obj
+ 0002:000000b0       gDriverConfig              000000000000d0b0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:000000b8       gEfiGuardSupportedEfiVersion 000000000000d0b8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:000000c0       gEfiGuardDriverProtocol    000000000000d0c0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:000000c8       gBlStatusPrint             000000000000d0c8     EfiGuardDxe:PatchWinload.obj
+ 0002:000000e0       ??_C@_1BK@IPCENMMM@?$AAb?$AAo?$AAo?$AAt?$AAm?$AAg?$AAf?$AAw?$AA?4?$AAe?$AAf?$AAi@ 000000000000d0e0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:00000100       ??_C@_1BO@LCGEIJFN@?$AAB?$AAo?$AAo?$AAt?$AAm?$AAg?$AAf?$AAw?$AA_?$AAm?$AAs?$AA?4?$AAv?$AAc@ 000000000000d100     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:00000120       ??_C@_1BI@OLENHAHE@?$AAb?$AAo?$AAo?$AAt?$AAx?$AA6?$AA4?$AA?4?$AAe?$AAf?$AAi@ 000000000000d120     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:00000140       ??_C@_1CC@CMBFFPHO@?$AAr?$AAo?$AAo?$AAd?$AAk?$AAc?$AAa?$AAB?$AAd?$AAr?$AAa?$AAu?$AAG?$AAi?$AAf@ 000000000000d140     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:00000168       ??_C@_1DO@JLGMJBO@?$AA?$AN?$AA?6?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAa?$AAn?$AAy?$AA?5?$AAk?$AAe?$AAy@ 000000000000d168     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:000001b0       ??_C@_1HM@MCLCACGF@?$AA?$AN?$AA?6?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAa?$AAn?$AAy?$AA?5?$AAk?$AAe?$AAy@ 000000000000d1b0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:00000230       gHookTemplate              000000000000d230     EfiGuardDxe:PatchBootmgr.obj
+ 0002:00000250       ??_C@_0BC@DAJMIJHM@RtlPcToFileHeader@ 000000000000d250     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000270       ??_C@_0BA@HAHFAAIP@ExAllocatePool2@ 000000000000d270     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000280       ??_C@_0N@HJEACMNF@CiInitialize@ 000000000000d280     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000290       ??_C@_06HNBHPDBP@CI?4dll@  000000000000d290     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000002a0       ??_C@_1IG@HEJDJAL@?$AA?$FL?$AA?$CL?$AA?$FN?$AA?5?$AAS?$AAu?$AAc?$AAc?$AAe?$AAs?$AAs?$AAf?$AAu?$AAl?$AAl@ 000000000000d2a0     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000330       ??_C@_1MO@LIIKNHJE@?$AA?$FL?$AA?$CL?$AA?$FN?$AA?5?$AAP?$AAa?$AAt?$AAc?$AAh?$AAN?$AAt?$AAo?$AAs?$AAk?$AAr@ 000000000000d330     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000400       ??_C@_1LI@EMNOFNOE@?$AA?$FL?$AA?9?$AA?$FN?$AA?5?$AAP?$AAa?$AAt?$AAc?$AAh?$AAN?$AAt?$AAo?$AAs?$AAk?$AAr@ 000000000000d400     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000004b8       ??_C@_04LGGJDDML@INIT@     000000000000d4b8     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000004c0       ??_C@_05GCIAPODO@?4text@   000000000000d4c0     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000004c8       ??_C@_04NKLNNIHE@PAGE@     000000000000d4c8     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000004d0       ??_C@_1FO@LOKFDGED@?$AA?$AN?$AA?6?$AA?$FL?$AAP?$AAa?$AAt?$AAc?$AAh?$AAN?$AAt?$AAo?$AAs?$AAk?$AAr?$AAn@ 000000000000d4d0     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:000005b0       ??_C@_1BI@DMGDHIGG@?$AAB?$AAO?$AAO?$AAT?$AAM?$AAG?$AAR?$AA?4?$AAX?$AAS?$AAL@ 000000000000d5b0     EfiGuardDxe:pe.obj
+ 0002:000005c8       ??_C@_1BK@EIAEHNBL@?$AAO?$AAS?$AAL?$AAO?$AAA?$AAD?$AAE?$AAR?$AA?4?$AAX?$AAS?$AAL@ 000000000000d5c8     EfiGuardDxe:pe.obj
+ 0002:000005f0       ??_C@_1BK@ELHOPPAM@?$AAn?$AAt?$AAo?$AAs?$AAk?$AAr?$AAn?$AAl?$AA?4?$AAe?$AAx?$AAe@ 000000000000d5f0     EfiGuardDxe:pe.obj
+ 0002:00000610       ??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@ 000000000000d610     EfiGuardDxe:pe.obj
+ 0002:000007b0       ??_C@_1GC@GHAJEKKG@?$AA?$CK?$AA?$CK?$AA?$CK?$AA?5?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAi?$AAs?$AA?5@ 000000000000d7b0     EfiGuardDxe:PatchWinload.obj
+ 0002:00000814       ??_C@_06HLMNBFAL@?4rdata@  000000000000d814     EfiGuardDxe:PatchWinload.obj
+ 0002:00000820       ??_C@_08NJHNCLAD@BlBdStop@ 000000000000d820     EfiGuardDxe:PatchWinload.obj
+ 0002:00000830       ??_C@_0O@HFDGIOJA@BlStatusPrint@ 000000000000d830     EfiGuardDxe:PatchWinload.obj
+ 0002:00000840       ??_C@_1GC@JBDIJIGH@?$AA?$AN?$AA?6?$AAW?$AAA?$AAR?$AAN?$AAI?$AAN?$AAG?$AA?3?$AA?5?$AAf?$AAa?$AAi?$AAl@ 000000000000d840     EfiGuardDxe:PatchWinload.obj
+ 0002:00000920       OPERAND_DEFINITIONS        000000000000d920     EfiGuardDxe:SharedData.obj
+ 0002:00019da0       ISTR_DEFINITIONS_VEX       0000000000026da0     EfiGuardDxe:SharedData.obj
+ 0002:000212f0       ISTR_DEFINITIONS_3DNOW     000000000002e2f0     EfiGuardDxe:SharedData.obj
+ 0002:00021590       ISTR_DEFINITIONS_XOP       000000000002e590     EfiGuardDxe:SharedData.obj
+ 0002:00021fe0       ISTR_DEFINITIONS_LEGACY    000000000002efe0     EfiGuardDxe:SharedData.obj
+ 0002:00029fa0       zydis_decoder_tree_root    0000000000036fa0     EfiGuardDxe:DecoderData.obj
+ 0002:00029fa4       FILTERS_MODE_WBNOINVD      0000000000036fa4     EfiGuardDxe:DecoderData.obj
+ 0002:00029fb0       FILTERS_PREFIX_GROUP1      0000000000036fb0     EfiGuardDxe:DecoderData.obj
+ 0002:00029fd0       FILTERS_MODRM_REG          0000000000036fd0     EfiGuardDxe:DecoderData.obj
+ 0002:0002ab30       FILTERS_MODE_COMPACT       0000000000037b30     EfiGuardDxe:DecoderData.obj
+ 0002:0002b348       FILTERS_MODE               0000000000038348     EfiGuardDxe:DecoderData.obj
+ 0002:0002b358       FILTERS_MODE_MPX           0000000000038358     EfiGuardDxe:DecoderData.obj
+ 0002:0002b370       FILTERS_ADDRESS_SIZE       0000000000038370     EfiGuardDxe:DecoderData.obj
+ 0002:0002b580       FILTERS_VECTOR_LENGTH      0000000000038580     EfiGuardDxe:DecoderData.obj
+ 0002:0002eda0       FILTERS_XOP                000000000003bda0     EfiGuardDxe:DecoderData.obj
+ 0002:0002edd0       FILTERS_MODE_AMD           000000000003bdd0     EfiGuardDxe:DecoderData.obj
+ 0002:0002ee40       FILTERS_MODE_IPREFETCH     000000000003be40     EfiGuardDxe:DecoderData.obj
+ 0002:0002ee50       FILTERS_MODRM_MOD_COMPACT  000000000003be50     EfiGuardDxe:DecoderData.obj
+ 0002:00031ae0       FILTERS_REX_W              000000000003eae0     EfiGuardDxe:DecoderData.obj
+ 0002:00034520       FILTERS_MANDATORY_PREFIX   0000000000041520     EfiGuardDxe:DecoderData.obj
+ 0002:00035eb0       FILTERS_VEX                0000000000042eb0     EfiGuardDxe:DecoderData.obj
+ 0002:00035f20       FILTERS_EMVEX              0000000000042f20     EfiGuardDxe:DecoderData.obj
+ 0002:00035fb8       FILTERS_MODE_LZCNT         0000000000042fb8     EfiGuardDxe:DecoderData.obj
+ 0002:00035fc4       FILTERS_MODE_UD0_COMPAT    0000000000042fc4     EfiGuardDxe:DecoderData.obj
+ 0002:00035fcc       FILTERS_MODE_CLDEMOTE      0000000000042fcc     EfiGuardDxe:DecoderData.obj
+ 0002:00035fd8       FILTERS_MODE_KNC           0000000000042fd8     EfiGuardDxe:DecoderData.obj
+ 0002:00036004       FILTERS_REX_B              0000000000043004     EfiGuardDxe:DecoderData.obj
+ 0002:00036010       FILTERS_MODRM_RM           0000000000043010     EfiGuardDxe:DecoderData.obj
+ 0002:000366d0       FILTERS_OPCODE             00000000000436d0     EfiGuardDxe:DecoderData.obj
+ 0002:0003f0d0       FILTERS_MODRM_MOD          000000000004c0d0     EfiGuardDxe:DecoderData.obj
+ 0002:0003f0e0       FILTERS_MODE_TZCNT         000000000004c0e0     EfiGuardDxe:DecoderData.obj
+ 0002:0003f0f0       FILTERS_OPERAND_SIZE       000000000004c0f0     EfiGuardDxe:DecoderData.obj
+ 0002:0003f268       FILTERS_MODE_CET           000000000004c268     EfiGuardDxe:DecoderData.obj
+ 0002:0003f288       ??_C@_0O@MLOLIMFM@?$DMnull?5string?$DO@ 000000000004c288     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f298       ??_C@_0M@BJJDNPHK@?$DMnull?5guid?$DO@ 000000000004c298     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f2a8       ??_C@_0DB@PMLHLBMO@?$CF08x?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF02@ 000000000004c2a8     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f2e0       ??_C@_0M@LHGBCIKM@?$DMnull?5time?$DO@ 000000000004c2e0     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f2f0       ??_C@_0BK@FCPKCIDD@?$CF02d?1?$CF02d?1?$CF04d?5?5?$CF02d?3?$CF02d@ 000000000004c2f0     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f30c       ??_C@_04JIMNDDED@?$CF08X@  000000000004c30c     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f314       ??_C@_02PCIJFNDE@?$AN?6@   000000000004c314     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f318       ??_C@_01LIIJDEN@?$AN@      000000000004c318     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f320       mWarningString             000000000004c320     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f3f0       mErrorString               000000000004c3f0     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f6d0       mHexStr                    000000000004c6d0     BasePrintLib:PrintLibInternal.obj
+ 0002:0003f6fc       __volatile_metadata        000000000004c6fc     <linker-defined>
+ 0002:0003ffa8       gBootmgfwHandle            000000000004cfa8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffb0       gEfiAtRuntime              000000000004cfb0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffb8       gTextInputEx               000000000004cfb8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffc8       gEfiExitBootServicesEvent  000000000004cfc8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffd0       gEfiGoneVirtual            000000000004cfd0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffd8       gEfiVirtualNotifyEvent     000000000004cfd8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffe0       gOriginalBootmgrImgArchStartBootApplication 000000000004cfe0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003ffe8       gBootmgfwImgArchStartBootApplicationBackup 000000000004cfe8     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fff8       gOriginalBootmgfwImgArchStartBootApplication 000000000004cff8     EfiGuardDxe:PatchBootmgr.obj
+ 0002:00040000       gBootmgrImgArchStartBootApplicationBackup 000000000004d000     EfiGuardDxe:PatchBootmgr.obj
+ 0002:00040010       gOriginalOslFwpKernelSetupPhase1 000000000004d010     EfiGuardDxe:PatchWinload.obj
+ 0002:00040018       gOslFwpKernelSetupPhase1Backup 000000000004d018     EfiGuardDxe:PatchWinload.obj
+ 0002:00040028       gST                        000000000004d028     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0002:00040030       gBS                        000000000004d030     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0002:00040038       gImageHandle               000000000004d038     UefiBootServicesTableLib:UefiBootServicesTableLib.obj
+ 0002:00040040       mDevicePathLibDevicePathToText 000000000004d040     UefiDevicePathLibDevicePathProtocol:UefiDevicePathLib.obj
+ 0002:00040048       mDevicePathLibDevicePathUtilities 000000000004d048     UefiDevicePathLibDevicePathProtocol:UefiDevicePathLib.obj
+ 0002:00040050       gRT                        000000000004d050     UefiRuntimeServicesTableLib:UefiRuntimeServicesTableLib.obj
+ 0002:00040060       gKernelPatchInfo           000000000004d060     <common>
+
+ entry point at        0001:000001d8
+
+ Static symbols
+
+ 0001:00000015       AsmDisableCet.SsDone       0000000000001015     EfiGuardDxe:Cet.obj
+ 0001:0000009a       InternalMemCopyMem.0       000000000000109a     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:000000b2       InternalMemCopyMem.1       00000000000010b2     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:000000c5       InternalMemCopyMem.2       00000000000010c5     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:000000e2       @CopyBackward              00000000000010e2     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:000000eb       @CopyBytes                 00000000000010eb     BaseMemoryLibOptDxe:CopyMem.obj
+ 0001:000001af       AsmCpuid.0                 00000000000011af     BaseLib:CpuId.obj
+ 0001:000001b4       AsmCpuid.1                 00000000000011b4     BaseLib:CpuId.obj
+ 0001:000001bb       AsmCpuid.2                 00000000000011bb     BaseLib:CpuId.obj
+ 0001:000001c4       AsmCpuid.3                 00000000000011c4     BaseLib:CpuId.obj
+ 0001:000018c0       HookedBootManagerImgArchStartBootApplication 00000000000028c0 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00001aa0       HookedBootmgfwImgArchEfiStartBootApplication_Vista 0000000000002aa0 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00001ae0       HookedBootmgfwImgArchStartBootApplication_Eight 0000000000002ae0 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00001b10       HookedBootmgrImgArchEfiStartBootApplication_Vista 0000000000002b10 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00001b50       HookedBootmgrImgArchStartBootApplication_Eight 0000000000002b50 f   EfiGuardDxe:PatchBootmgr.obj
+ 0001:00001ff0       DisablePatchGuard          0000000000002ff0 f   EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:000032c4       $LN907                     00000000000042c4     EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:000032dc       $LN906                     00000000000042dc     EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:000032f4       $LN905                     00000000000042f4     EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:00003310       DisableDSE                 0000000000004310 f   EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:00004628       $LN875                     0000000000005628     EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:00004640       $LN874                     0000000000005640     EfiGuardDxe:PatchNtoskrnl.obj
+ 0001:00005370       ZydisDecodeVEX             0000000000006370 f   EfiGuardDxe:Decoder.obj
+ 0001:000054f0       ZydisReadDisplacement      00000000000064f0 f   EfiGuardDxe:Decoder.obj
+ 0001:00005680       ZydisReadImmediate         0000000000006680 f   EfiGuardDxe:Decoder.obj
+ 0001:000058c0       ZydisCalcRegisterId        00000000000068c0 f   EfiGuardDxe:Decoder.obj
+ 0001:00005978       $LN27                      0000000000006978     EfiGuardDxe:Decoder.obj
+ 0001:000059a0       ZydisSetOperandSizeAndElementInfo 00000000000069a0 f   EfiGuardDxe:Decoder.obj
+ 0001:00005b00       ZydisDecodeOperandRegister 0000000000006b00 f   EfiGuardDxe:Decoder.obj
+ 0001:00005ba0       ZydisDecodeOperandMemory   0000000000006ba0 f   EfiGuardDxe:Decoder.obj
+ 0001:00005ed0       ZydisDecodeOperandImplicitRegister 0000000000006ed0 f   EfiGuardDxe:Decoder.obj
+ 0001:000060ec       $LN48                      00000000000070ec     EfiGuardDxe:Decoder.obj
+ 0001:00006110       ZydisDecodeOperandImplicitMemory 0000000000007110 f   EfiGuardDxe:Decoder.obj
+ 0001:00006470       $LN85                      0000000000007470     EfiGuardDxe:Decoder.obj
+ 0001:000064a0       ZydisDecodeOperands        00000000000074a0 f   EfiGuardDxe:Decoder.obj
+ 0001:00006a70       $LN188                     0000000000007a70     EfiGuardDxe:Decoder.obj
+ 0001:00006abc       $LN187                     0000000000007abc     EfiGuardDxe:Decoder.obj
+ 0001:00006ad4       $LN186                     0000000000007ad4     EfiGuardDxe:Decoder.obj
+ 0001:00006b00       ZydisSetAttributes         0000000000007b00 f   EfiGuardDxe:Decoder.obj
+ 0001:00006f90       $LN91                      0000000000007f90     EfiGuardDxe:Decoder.obj
+ 0001:00006fa8       $LN90                      0000000000007fa8     EfiGuardDxe:Decoder.obj
+ 0001:00006fc4       $LN89                      0000000000007fc4     EfiGuardDxe:Decoder.obj
+ 0001:00007004       $LN88                      0000000000008004     EfiGuardDxe:Decoder.obj
+ 0001:00007020       $LN87                      0000000000008020     EfiGuardDxe:Decoder.obj
+ 0001:00007060       ZydisCollectOptionalPrefixes 0000000000008060 f   EfiGuardDxe:Decoder.obj
+ 0001:000072a4       $LN56                      00000000000082a4     EfiGuardDxe:Decoder.obj
+ 0001:000072c0       $LN55                      00000000000082c0     EfiGuardDxe:Decoder.obj
+ 0001:00007390       ZydisDecodeOptionalInstructionParts 0000000000008390 f   EfiGuardDxe:Decoder.obj
+ 0001:00007600       ZydisNodeHandlerOpcode     0000000000008600 f   EfiGuardDxe:Decoder.obj
+ 0001:00007ad8       $LN158                     0000000000008ad8     EfiGuardDxe:Decoder.obj
+ 0001:00007b10       ZydisPopulateRegisterIds   0000000000008b10 f   EfiGuardDxe:Decoder.obj
+ 0001:00007d60       ZydisCheckErrorConditions  0000000000008d60 f   EfiGuardDxe:Decoder.obj
+ 0001:00007f70       ZydisDecodeInstruction     0000000000008f70 f   EfiGuardDxe:Decoder.obj
+ 0001:000088c4       $LN299                     00000000000098c4     EfiGuardDxe:Decoder.obj
+ 0001:0000893c       $LN298                     000000000000993c     EfiGuardDxe:Decoder.obj
+ 0001:00008954       $LN297                     0000000000009954     EfiGuardDxe:Decoder.obj
+ 0001:0000896c       $LN296                     000000000000996c     EfiGuardDxe:Decoder.obj
+ 0001:00009284       $LN294                     000000000000a284     EfiGuardDxe:PatchWinload.obj
+ 0001:00009794       $LN360                     000000000000a794     EfiGuardDxe:PatchWinload.obj
+ 0001:0000a194       $LN517                     000000000000b194     EfiGuardDxe:PatchWinload.obj
+ 0001:0000a1ac       $LN516                     000000000000b1ac     EfiGuardDxe:PatchWinload.obj
+ 0001:0000a1c4       $LN515                     000000000000b1c4     EfiGuardDxe:PatchWinload.obj
+ 0001:0000ab88       $LN33                      000000000000bb88     EfiGuardDxe:DecoderData.obj
+ 0002:000000d0       ImgpFilterValidationFailureMessage 000000000000d0d0     EfiGuardDxe:PatchWinload.obj
+ 0002:0000023c       SigImgArchStartBootApplication 000000000000d23c     EfiGuardDxe:PatchBootmgr.obj
+ 0002:00000530       SeCodeIntegrityQueryInformationPatch 000000000000d530     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000548       SigKiVerifyScopesExecute   000000000000d548     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000558       SigKiSwInterrupt           000000000000d558     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000568       SigKiMcaDeferredRecoveryService 000000000000d568     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000580       SigSeCodeIntegrityQueryInformation 000000000000d580     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000598       SigKeInitAmd64SpecificState 000000000000d598     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:00000630       ?available_regs@?1??ZydisPopulateRegisterIds@@9@9 000000000000d630     EfiGuardDxe:Decoder.obj
+ 0002:00000648       ?broadcasts@?5??ZydisSetAVXInformation@@9@9 000000000000d648     EfiGuardDxe:Decoder.obj
+ 0002:00000668       ?address_size_map@?1??ZydisSetEffectiveAddressWidth@@9@9 000000000000d668     EfiGuardDxe:Decoder.obj
+ 0002:00000680       ?mapping@?2??ZydisSetAttributes@@9@9 000000000000d680     EfiGuardDxe:Decoder.obj
+ 0002:000006a0       ?lookup@?8??ZydisPopulateRegisterIds@@9@9 000000000000d6a0     EfiGuardDxe:Decoder.obj
+ 0002:000006b0       ?lookup@?3??ZydisSetAVXInformation@@9@9 000000000000d6b0     EfiGuardDxe:Decoder.obj
+ 0002:000006b0       ?lookup@?4??ZydisSetAVXInformation@@9@9 000000000000d6b0     EfiGuardDxe:Decoder.obj
+ 0002:000006b8       ?indices@?3??ZydisDecodeOperandMemory@@9@9 000000000000d6b8     EfiGuardDxe:Decoder.obj
+ 0002:000006d8       ?lookup@?1??ZydisDecodeOperandImplicitMemory@@9@9 000000000000d6d8     EfiGuardDxe:Decoder.obj
+ 0002:000006d8       ?lookup@?3??ZydisDecodeOperandImplicitRegister@@9@9 000000000000d6d8     EfiGuardDxe:Decoder.obj
+ 0002:000006e8       ?bases@?3??ZydisDecodeOperandMemory@@9@9 000000000000d6e8     EfiGuardDxe:Decoder.obj
+ 0002:00000710       ?operand_size_map@?1??ZydisSetEffectiveOperandWidth@@9@9 000000000000d710     EfiGuardDxe:Decoder.obj
+ 0002:00000750       ?mapping@?3??ZydisSetAttributes@@9@9 000000000000d750     EfiGuardDxe:Decoder.obj
+ 0002:00000770       ?mask_reg@?2??ZydisPopulateRegisterIds@@9@9 000000000000d770     EfiGuardDxe:Decoder.obj
+ 0002:00000780       ?mask_rm@?2??ZydisPopulateRegisterIds@@9@9 000000000000d780     EfiGuardDxe:Decoder.obj
+ 0002:00000790       ?mapping@?4??ZydisSetAttributes@@9@9 000000000000d790     EfiGuardDxe:Decoder.obj
+ 0002:000008a8       VbsPolicyDisabledVariableName 000000000000d8a8     EfiGuardDxe:PatchWinload.obj
+ 0002:000008d0       SigBlStatusPrint           000000000000d8d0     EfiGuardDxe:PatchWinload.obj
+ 0002:000008f8       SigOslFwpKernelSetupPhase1 000000000000d8f8     EfiGuardDxe:PatchWinload.obj
+ 0002:00000908       MicrosoftVendorGuid        000000000000d908     EfiGuardDxe:PatchWinload.obj
+ 0002:00019cb0       ?lookup@?1??ZydisGetElementInfo@@9@9 0000000000026cb0     EfiGuardDxe:SharedData.obj
+ 0002:00020780       ACCESSED_FLAGS             000000000002d780     EfiGuardDxe:SharedData.obj
+ 0002:00029230       REG_LOOKUP                 0000000000036230     EfiGuardDxe:Register.obj
+ 0002:00029eb0       REG_CLASS_LOOKUP           0000000000036eb0     EfiGuardDxe:Register.obj
+ 0002:0002b230       INSTR_ENCODINGS            0000000000038230     EfiGuardDxe:DecoderData.obj
+ 0002:0003f868       $unwind$_ModuleEntryPoint  000000000004c868     UefiDriverEntryPoint:DriverEntryPoint.obj
+ 0002:0003f874       $unwind$SetServicePointer  000000000004c874     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f880       $chain$0$SetServicePointer 000000000004c880     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f894       $chain$2$SetServicePointer 000000000004c894     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f8ac       $chain$3$SetServicePointer 000000000004c8ac     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f8c0       $chain$4$SetServicePointer 000000000004c8c0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f8d0       $unwind$HookedLoadImage    000000000004c8d0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f8e0       $chain$3$HookedLoadImage   000000000004c8e0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f900       $chain$4$HookedLoadImage   000000000004c900     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f910       $unwind$HookedSetVariable  000000000004c910     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f920       $chain$0$HookedSetVariable 000000000004c920     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f934       $chain$2$HookedSetVariable 000000000004c934     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f934       $chain$4$HookedSetVariable 000000000004c934     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f948       $chain$5$HookedSetVariable 000000000004c948     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f958       $unwind$ExitBootServicesEvent 000000000004c958     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f964       $chain$0$ExitBootServicesEvent 000000000004c964     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f978       $chain$1$ExitBootServicesEvent 000000000004c978     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f98c       $chain$3$ExitBootServicesEvent 000000000004c98c     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9a4       $chain$4$ExitBootServicesEvent 000000000004c9a4     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9b8       $chain$5$ExitBootServicesEvent 000000000004c9b8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9c8       $chain$6$ExitBootServicesEvent 000000000004c9c8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9d8       $unwind$SetVirtualAddressMapEvent 000000000004c9d8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9e0       $unwind$EfiGuardUnload     000000000004c9e0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003f9e0       $unwind$HookedBootmgfwImgArchEfiStartBootApplication_Vista 000000000004c9e0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003f9e0       $unwind$HookedBootmgfwImgArchStartBootApplication_Eight 000000000004c9e0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003f9e0       $unwind$HookedBootmgrImgArchEfiStartBootApplication_Vista 000000000004c9e0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003f9e0       $unwind$HookedBootmgrImgArchStartBootApplication_Eight 000000000004c9e0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003f9e8       $chain$6$EfiGuardUnload    000000000004c9e8     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa14       $chain$7$EfiGuardUnload    000000000004ca14     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa24       $unwind$EfiGuardInitialize 000000000004ca24     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa2c       $chain$1$EfiGuardInitialize 000000000004ca2c     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa44       $chain$3$EfiGuardInitialize 000000000004ca44     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa5c       $chain$4$EfiGuardInitialize 000000000004ca5c     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003fa6c       $unwind$RtlSleep           000000000004ca6c     EfiGuardDxe:util.obj
+ 0002:0003fa78       $unwind$PrintLoadedImageInfo 000000000004ca78     EfiGuardDxe:util.obj
+ 0002:0003fa80       $unwind$AppendKernelPatchMessage 000000000004ca80     EfiGuardDxe:util.obj
+ 0002:0003fa8c       $unwind$PrintKernelPatchInfo 000000000004ca8c     EfiGuardDxe:util.obj
+ 0002:0003fa9c       $unwind$CopyWpMem          000000000004ca9c     EfiGuardDxe:util.obj
+ 0002:0003fa9c       $unwind$SetWpMem           000000000004ca9c     EfiGuardDxe:util.obj
+ 0002:0003fab4       $unwind$WaitForKey         000000000004cab4     EfiGuardDxe:util.obj
+ 0002:0003fac4       $unwind$HookedBootManagerImgArchStartBootApplication 000000000004cac4     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fae0       $unwind$PatchBootManager   000000000004cae0     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003faec       $chain$3$PatchBootManager  000000000004caec     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fb0c       $chain$5$PatchBootManager  000000000004cb0c     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fb2c       $chain$7$PatchBootManager  000000000004cb2c     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fb44       $chain$8$PatchBootManager  000000000004cb44     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fb58       $chain$9$PatchBootManager  000000000004cb58     EfiGuardDxe:PatchBootmgr.obj
+ 0002:0003fb68       $unwind$DisablePatchGuard  000000000004cb68     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fb80       $unwind$DisableDSE         000000000004cb80     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fb90       $chain$1$DisableDSE        000000000004cb90     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fba8       $chain$4$DisableDSE        000000000004cba8     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fbc4       $chain$5$DisableDSE        000000000004cbc4     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fbd4       $chain$7$DisableDSE        000000000004cbd4     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fbf8       $unwind$PatchNtoskrnl      000000000004cbf8     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fc10       $chain$3$PatchNtoskrnl     000000000004cc10     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fc28       $chain$4$PatchNtoskrnl     000000000004cc28     EfiGuardDxe:PatchNtoskrnl.obj
+ 0002:0003fc38       $unwind$ZydisNodeHandlerOpcode 000000000004cc38     EfiGuardDxe:Decoder.obj
+ 0002:0003fc38       $unwind$RtlpImageNtHeaderEx 000000000004cc38     EfiGuardDxe:pe.obj
+ 0002:0003fc44       $unwind$GetInputFileType   000000000004cc44     EfiGuardDxe:pe.obj
+ 0002:0003fc50       $chain$1$GetInputFileType  000000000004cc50     EfiGuardDxe:pe.obj
+ 0002:0003fc68       $chain$3$GetInputFileType  000000000004cc68     EfiGuardDxe:pe.obj
+ 0002:0003fc80       $unwind$GetProcedureAddress 000000000004cc80     EfiGuardDxe:pe.obj
+ 0002:0003fc9c       $unwind$FindIATAddressForImport 000000000004cc9c     EfiGuardDxe:pe.obj
+ 0002:0003fcb8       $unwind$ZydisDecodeOperandImplicitMemory 000000000004ccb8     EfiGuardDxe:Decoder.obj
+ 0002:0003fcb8       $unwind$RtlpImageDirectoryEntryToDataEx 000000000004ccb8     EfiGuardDxe:pe.obj
+ 0002:0003fccc       $unwind$ZydisDecodeOperandImplicitRegister 000000000004cccc     EfiGuardDxe:Decoder.obj
+ 0002:0003fccc       $unwind$FindFunctionStart  000000000004cccc     EfiGuardDxe:pe.obj
+ 0002:0003fcd8       $unwind$FindResourceDataById 000000000004ccd8     EfiGuardDxe:pe.obj
+ 0002:0003fce8       $unwind$ZydisDecodeVEX     000000000004cce8     EfiGuardDxe:Decoder.obj
+ 0002:0003fd00       $unwind$ZydisReadImmediate 000000000004cd00     EfiGuardDxe:Decoder.obj
+ 0002:0003fd00       $unwind$ZydisSetOperandSizeAndElementInfo 000000000004cd00     EfiGuardDxe:Decoder.obj
+ 0002:0003fd08       $unwind$ZydisDecodeOperandMemory 000000000004cd08     EfiGuardDxe:Decoder.obj
+ 0002:0003fd18       $chain$0$ZydisDecodeOperandMemory 000000000004cd18     EfiGuardDxe:Decoder.obj
+ 0002:0003fd2c       $chain$1$ZydisDecodeOperandMemory 000000000004cd2c     EfiGuardDxe:Decoder.obj
+ 0002:0003fd40       $chain$2$ZydisDecodeOperandMemory 000000000004cd40     EfiGuardDxe:Decoder.obj
+ 0002:0003fd40       $chain$4$ZydisDecodeOperandMemory 000000000004cd40     EfiGuardDxe:Decoder.obj
+ 0002:0003fd50       $chain$3$ZydisDecodeOperandMemory 000000000004cd50     EfiGuardDxe:Decoder.obj
+ 0002:0003fd64       $chain$5$ZydisDecodeOperandMemory 000000000004cd64     EfiGuardDxe:Decoder.obj
+ 0002:0003fd78       $chain$6$ZydisDecodeOperandMemory 000000000004cd78     EfiGuardDxe:Decoder.obj
+ 0002:0003fd88       $chain$7$ZydisDecodeOperandMemory 000000000004cd88     EfiGuardDxe:Decoder.obj
+ 0002:0003fd88       $chain$9$ZydisDecodeOperandMemory 000000000004cd88     EfiGuardDxe:Decoder.obj
+ 0002:0003fd98       $chain$8$ZydisDecodeOperandMemory 000000000004cd98     EfiGuardDxe:Decoder.obj
+ 0002:0003fdb0       $unwind$ZydisDecodeOperands 000000000004cdb0     EfiGuardDxe:Decoder.obj
+ 0002:0003fdcc       $unwind$ZydisSetAttributes 000000000004cdcc     EfiGuardDxe:Decoder.obj
+ 0002:0003fdd8       $unwind$ZydisCollectOptionalPrefixes 000000000004cdd8     EfiGuardDxe:Decoder.obj
+ 0002:0003fde8       $unwind$ZydisDecodeOptionalInstructionParts 000000000004cde8     EfiGuardDxe:Decoder.obj
+ 0002:0003fdfc       $unwind$ZydisPopulateRegisterIds 000000000004cdfc     EfiGuardDxe:Decoder.obj
+ 0002:0003fe18       $unwind$ZydisCheckErrorConditions 000000000004ce18     EfiGuardDxe:Decoder.obj
+ 0002:0003fe28       $chain$2$ZydisCheckErrorConditions 000000000004ce28     EfiGuardDxe:Decoder.obj
+ 0002:0003fe44       $chain$3$ZydisCheckErrorConditions 000000000004ce44     EfiGuardDxe:Decoder.obj
+ 0002:0003fe54       $chain$4$ZydisCheckErrorConditions 000000000004ce54     EfiGuardDxe:Decoder.obj
+ 0002:0003fe70       $unwind$ZydisDecodeInstruction 000000000004ce70     EfiGuardDxe:Decoder.obj
+ 0002:0003fe8c       $unwind$HookedOslFwpKernelSetupPhase1 000000000004ce8c     EfiGuardDxe:PatchWinload.obj
+ 0002:0003fea4       $unwind$PatchImgpValidateImageHash 000000000004cea4     EfiGuardDxe:PatchWinload.obj
+ 0002:0003febc       $chain$0$PatchImgpValidateImageHash 000000000004cebc     EfiGuardDxe:PatchWinload.obj
+ 0002:0003fed0       $chain$1$PatchImgpValidateImageHash 000000000004ced0     EfiGuardDxe:PatchWinload.obj
+ 0002:0003fee0       $chain$2$PatchImgpValidateImageHash 000000000004cee0     EfiGuardDxe:PatchWinload.obj
+ 0002:0003fef4       $unwind$PatchImgpFilterValidationFailure 000000000004cef4     EfiGuardDxe:PatchWinload.obj
+ 0002:0003ff14       $unwind$FindOslFwpKernelSetupPhase1 000000000004cf14     EfiGuardDxe:PatchWinload.obj
+ 0002:0003ff34       $unwind$PatchWinload       000000000004cf34     EfiGuardDxe:PatchWinload.obj
+ 0002:0003ff4c       $unwind$InternalAllocatePool 000000000004cf4c     UefiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0002:0003ff54       $unwind$BasePrintLibSPrintMarker 000000000004cf54     BasePrintLib:PrintLibInternal.obj
+ 0002:0003ff70       $unwind$BasePrintLibSPrint 000000000004cf70     BasePrintLib:PrintLibInternal.obj
+ 0002:0003ff78       $unwind$InternalPrint      000000000004cf78     UefiLib:UefiLibPrint.obj
+ 0002:0003ff90       $unwind$Print              000000000004cf90     UefiLib:UefiLibPrint.obj
+ 0002:0003ffa0       mOriginalLoadImage         000000000004cfa0     EfiGuardDxe:EfiGuardDxe.obj
+ 0002:0003ffc0       mOriginalSetVariable       000000000004cfc0     EfiGuardDxe:EfiGuardDxe.obj

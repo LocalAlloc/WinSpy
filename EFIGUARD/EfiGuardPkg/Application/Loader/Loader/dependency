@@ -1,0 +1,11 @@
+
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\Application\Loader\Loader\OUTPUT\AutoGen.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\Application\Loader\Loader\OUTPUT\AutoGen.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\Application\Loader\Loader\OUTPUT\Loader.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\Application\Loader\Loader\OUTPUT\Loader.c.deps
+!ENDIF
+
+               

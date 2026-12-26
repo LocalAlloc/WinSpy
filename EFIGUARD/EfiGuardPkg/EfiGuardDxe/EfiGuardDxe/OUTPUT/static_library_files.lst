@@ -1,0 +1,15 @@
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/EfiGuardPkg/EfiGuardDxe/EfiGuardDxe/OUTPUT/EfiGuardDxe.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull/OUTPUT/FilterLibNull.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/DxePcdLib/DxePcdLib/OUTPUT/DxePcdLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BaseMemoryLibOptDxe/BaseMemoryLibOptDxe/OUTPUT/BaseMemoryLibOptDxe.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BaseDebugLibNull/BaseDebugLibNull/OUTPUT/BaseDebugLibNull.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib/OUTPUT/UefiBootServicesTableLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib/OUTPUT/UefiMemoryAllocationLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiDevicePathLibDevicePathProtocol/UefiDevicePathLibDevicePathProtocol/OUTPUT/UefiDevicePathLibDevicePathProtocol.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib/OUTPUT/UefiRuntimeServicesTableLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BaseTimerLibNullTemplate/BaseTimerLibNullTemplate/OUTPUT/BaseTimerLibNullTemplate.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint/OUTPUT/UefiDriverEntryPoint.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/UefiLib/UefiLib/OUTPUT/UefiLib.lib
+i:/edk/edk2/Build/EfiGuard/RELEASE_VS2019/X64/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib/OUTPUT/BaseSynchronizationLib.lib

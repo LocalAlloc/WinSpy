@@ -1,0 +1,75 @@
+
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\X64\Cet.nasm.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\X64\Cet.nasm.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Decoder.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Decoder.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\DecoderData.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\DecoderData.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\MetaInfo.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\MetaInfo.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Mnemonic.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Mnemonic.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Register.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Register.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Segment.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Segment.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\SharedData.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\SharedData.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\String.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\String.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Utils.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Utils.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Zydis.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\Zydis\src\Zydis.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\AutoGen.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\AutoGen.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\EfiGuardDxe.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\EfiGuardDxe.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchBootmgr.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchBootmgr.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchNtoskrnl.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchNtoskrnl.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchWinload.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\PatchWinload.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\pe.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\pe.c.deps
+!ENDIF
+
+!IF EXIST(i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\util.c.deps)
+!INCLUDE i:\edk\edk2\Build\EfiGuard\RELEASE_VS2019\X64\EfiGuardPkg\EfiGuardDxe\EfiGuardDxe\OUTPUT\util.c.deps
+!ENDIF
+
+               
