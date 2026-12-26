@@ -71,11 +71,19 @@ The Creator is not responsible for any "illegal" use of this code. It is purely 
 
 ## File Explanation.
 
-the docs folder contains the actual malware source code. It includes the main solution file. Compile it with Visual Studio 2022. It is missing a few resources like the icon file and stuff. Not too much of a bother right?
+the docs folder contains the actual malware source code. It includes the main solution file. Compile it with Visual Studio 2022. 
+
+It is missing a few resources like the icon file and stuff. Not too much of a bother right?
+
+
 The EFIGUARD folder contains the compiled efi files for the so mentioned bootkit. It is modified to suit the purpose you might as well check the source if your that much of a nerd. 
+
 the driver folder is the ring0 rootkit. It is quite handy. I have also attached a controller so it can be used to steer the driver. 
+
 the roo2du folder contains the ring1 rootkit(The dll file. Taken from the r77 rootkit. modified a bit to host the watchdog. And a bit more modifications.)
 
+## Donate and Contact (Please make sure to mention my name. And donate if you ever use this code. Changes and improvements are welcomed from anyone. Text me in discord ❤️)
 
-
+Monero : 49xzTsGU2tYQEEpnD1cTzwTLv7kzgnvmJXPsvkQ5gfm9VZ52aCVKbfFGU9GXhrFfqeAQp8ewMTtHRPC7t3PvS5zD5fQx2ks
+discord : peculiar_boy
 
