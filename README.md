@@ -2,12 +2,13 @@
 
 This is a malware I created during my inactivity of over 2 years from the malware community.
 
-# Sources (Thanks so much for making this code free to use!)
+## Sources
+*(Thanks so much for making this code free to use! ❤️)*
 
-https://github.com/mattiwatti/efiguard
-https://github.com/bytecode77/r77-rootkit (Dead now :( )
-https://github.com/ZeroMemoryEx/Chaos-Rootkit
-https://github.com/ayoubfaouzi/al-khaser
+- [EfiGuard](https://github.com/mattiwatti/efiguard)
+- [r77-rootkit](https://github.com/bytecode77/r77-rootkit) — *(Dead now :()*
+- [Chaos-Rootkit](https://github.com/ZeroMemoryEx/Chaos-Rootkit)
+- [al-khaser](https://github.com/ayoubfaouzi/al-khaser)
 
 # /* Small Note By The Author. */
 
