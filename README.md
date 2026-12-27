@@ -68,6 +68,10 @@ Whatever I wrote might be a overhaul. So verify it yourself.
 
 The Creator is not responsible for any "illegal" use of this code. It is purely for educational purposes **only**.
 
+The code contains dangerous features which have been disabled. Don't run any code that you don't understand. The Creator is not responsible for any damage caused to your machine. 
+
+But compiling this is also not that easy. So if you can compile it you understand it. And we have no legal problems :DD
+
 ---
 
 ## File Explanation.
